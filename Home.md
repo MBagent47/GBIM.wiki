@@ -1,5 +1,5 @@
-Welcome to the GBIM wiki!
-This app is a disctop library school management 
+# Welcome to the GBIM wiki!
+`This app is a disctop library school management `
 The I.N.F.S.P Mansourah library management project has been successfully implemented with the aim of developing skills in database management and application development. The objectives were achieved by using various technologies such as DELPHI 10.3 Architect for the desktop application and PHP, CSS, and HTML5 for the website. A comprehensive library management system was designed to streamline administrative operations and enhance user experience, utilizing data models and database management systems to provide a robust structure for data management. Features include user management, resource management, copy management, lending, and sanctions, thus providing a comprehensive solution for library management needs. The team intends to continue developing software solutions to meet changing user needs and improve everyone's experience in library management services. 
 ![](https://c.top4top.io/p_3183ck1wc1.png)
 ![](https://d.top4top.io/p_3183tndtv2.png)
